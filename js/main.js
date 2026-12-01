@@ -8,8 +8,8 @@
   const CONFIG = {
     // Countdown target: હસ્ત મેળાપ, બુધવાર તા. ૧૦-૨-૨૦૨૭, રાત્રે ૯:૩૦ (India time)
     countdownTo: '2027-02-10T21:30:00+05:30',
-    // Google Maps search for the venue text printed on the card
-    mapQuery: 'સમાજ વાડી, કાઠી દેવરીયા, ખંભાલીયા, દેવભૂમિ દ્વારકા, Gujarat',
+    // Exact Google Maps location of the venue (given by the family)
+    mapLink: 'https://maps.app.goo.gl/XSsxt8Fvj97J5XCQA',
     // Music: optional opening clip, then the background loop. Replace music.mp3 to change the song.
     music: { open: '', loop: 'assets/music/music.mp3', loopAfter: 0, loopLength: 63.36, volume: 0.7 },
     shareText:
@@ -39,9 +39,8 @@
   if (document.fonts && document.fonts.load) Promise.all([document.fonts.load('40px Shrikhand'), document.fonts.load('30px "Kumar One"')]).then(fitAll).catch(() => {});
 
   /* ---------- Links: maps + WhatsApp ---------- */
-  const q = encodeURIComponent(CONFIG.mapQuery);
-  $('#mapBtn').href = 'https://www.google.com/maps/search/?api=1&query=' + q;
-  $('#dirBtn').href = 'https://www.google.com/maps/dir/?api=1&destination=' + q;
+  $('#mapBtn').href = CONFIG.mapLink;
+  $('#dirBtn').href = CONFIG.mapLink;
   const siteUrl = location.protocol.startsWith('http') ? location.origin + location.pathname.replace(/index\.html$/, '') : '';
   const wa = 'https://wa.me/?text=' + encodeURIComponent(CONFIG.shareText + siteUrl);
   $('#waBtn').href = wa; $('#waFab').href = wa;

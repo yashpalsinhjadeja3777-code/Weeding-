@@ -66,6 +66,5 @@ In `index.html`, change `<meta property="og:image" content="assets/og-image.jpg"
 e.g. `https://yashpalsinh-hiralba.netlify.app/assets/og-image.jpg`, then re-upload.
 
 ## Change settings
-Top of `js/main.js` → `CONFIG`: countdown time, Google Maps search text, music volume.
+Top of `js/main.js` → `CONFIG`: countdown time, Google Maps link (`mapLink`), music volume.
 Top of `js/guest.js` → `CARD`: where the name and QR code are printed on page 1.
-If you send an exact Google Maps link for the Samaj Wadi, the map buttons can point to that exact pin.
