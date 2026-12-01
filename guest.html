@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>મહેમાન આમંત્રણ</title>
+<meta name="theme-color" content="#4a0a12">
+<link rel="icon" href="assets/img/ganesh.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Kumar+One&family=Baloo+Bhai+2:wght@600;700;800&family=Hind+Vadodara:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/guest.css">
+</head>
+<body class="gp">
+
+<header class="gp-head">
+  <i class="m a-ganesh gold" style="width:44px;margin:0 auto 6px" aria-hidden="true"></i>
+  <h1 class="shri shine-gold">મહેમાન આમંત્રણ</h1>
+  <p>ચિ. યશપાલસિંહ સંગ ચિ. હિરલબા · દરેક મહેમાન માટે પોતાની લિંક અને કંકોત્રી PDF</p>
+  <p class="gp-note">આ પેજની લિંક ફક્ત તમારી પાસે રાખજો.</p>
+</header>
+
+<main class="gp-main">
+
+  <!-- ===== One guest ===== -->
+  <section class="gp-card" aria-labelledby="oneTitle">
+    <h2 id="oneTitle">એક મહેમાન</h2>
+    <label for="gName">મહેમાનનું નામ</label>
+    <input id="gName" type="text" autocomplete="off" placeholder="શ્રી રમેશભાઈ પટેલ" maxlength="60">
+    <label for="gLine2">બીજી લીટી (જરૂર હોય તો)</label>
+    <input id="gLine2" type="text" autocomplete="off" placeholder="મુ. ખંભાલીયા" maxlength="60">
+    <p class="err" id="gErr" role="alert"></p>
+
+    <div class="pv-wrap">
+      <canvas id="preview" width="1080" height="1890" aria-label="કંકોત્રીનું પહેલું પાનું"></canvas>
+      <p class="pv-cap">PDF નું પહેલું પાનું · નામ પહેલા અને ત્રીજા પાના પર છપાશે</p>
+    </div>
+
+    <div class="gp-btns">
+      <button class="btn solid" id="pdfOne" type="button">PDF મોકલો</button>
+      <a class="btn wa-btn" id="waOne" href="#" target="_blank" rel="noopener">WhatsApp પર લિંક</a>
+      <button class="btn" id="copyOne" type="button">લિંક કોપી</button>
+      <a class="btn" id="viewOne" href="index.html" target="_blank" rel="noopener">આમંત્રણ જુઓ</a>
+    </div>
+    <p class="gp-link" id="linkOne"></p>
+    <p class="toast dark" id="toast" role="status"></p>
+  </section>
+
+  <!-- ===== Many guests ===== -->
+  <section class="gp-card" aria-labelledby="bulkTitle">
+    <h2 id="bulkTitle">ઘણા મહેમાન એક સાથે</h2>
+    <label for="bulk">દરેક લીટીમાં એક નામ</label>
+    <textarea id="bulk" rows="6" placeholder="શ્રી રમેશભાઈ પટેલ&#10;શ્રી મહેશભાઈ જાડેજા"></textarea>
+    <p class="err" id="bErr" role="alert"></p>
+    <div class="gp-btns">
+      <button class="btn solid" id="makeList" type="button">યાદી બનાવો</button>
+      <button class="btn" id="copyAll" type="button" hidden>બધી લિંક કોપી</button>
+    </div>
+    <ol class="glist" id="glist"></ol>
+  </section>
+
+  <p class="gp-help">PDF માં ૫ પ્રીમિયમ પાના: પહેલા પાને "શ્રીમાન" ની લીટી પર અને ત્રીજા પાને "સુજ્ઞ મહાશય શ્રી" પર મહેમાનનું નામ, અને છેલ્લા પાને વેબસાઇટ ખોલવા માટે QR કોડ.
+    ફોનમાં "PDF મોકલો" દબાવતા સીધું WhatsApp પસંદ કરી શકાશે; કમ્પ્યુટરમાં PDF ડાઉનલોડ થશે.</p>
+</main>
+
+<script src="js/qrcode.js"></script>
+<script src="js/premium-card.js"></script>
+<script src="js/guest.js"></script>
+</body>
+</html>
